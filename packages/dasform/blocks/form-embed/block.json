@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/form-embed",
+	"title": "Form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Shows one of your DasForm forms.",
+	"textdomain": "dasform",
+	"attributes": {
+		"formId": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "dasform-editor",
+	"keywords": [ "contact", "dasform" ],
+	"style": "dasform-form"
+}

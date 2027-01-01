@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/email-section",
+	"title": "Email section",
+	"category": "dasform",
+	"icon": "align-wide",
+	"description": "A band with its own background and spacing.",
+	"textdomain": "dasform",
+	"attributes": {
+		"backgroundColor": {
+			"type": "string",
+			"default": ""
+		},
+		"textColor": {
+			"type": "string",
+			"default": ""
+		},
+		"padding": {
+			"type": "integer",
+			"default": 24
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/email" ]
+}

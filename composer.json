@@ -1,0 +1,46 @@
+{
+	"name": "johnny861/dasform-monorepo",
+	"description": "Development tooling for the DasForm WordPress plugins.",
+	"type": "project",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.2"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+		"php-stubs/wp-cli-stubs": "^3.0",
+		"phpstan/phpstan": "^2.1",
+		"phpunit/phpunit": "^11.5",
+		"squizlabs/php_codesniffer": "^3.13",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-coding-standards/wpcs": "^3.4"
+	},
+	"autoload": {
+		"psr-4": {
+			"DasForm\\": "packages/dasform/src/",
+			"DasFormMailchimp\\": "packages/dasform-mailchimp/src/",
+			"DasFormHubSpot\\": "packages/dasform-hubspot/src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"DasForm\\Tests\\": "packages/dasform/tests/"
+		}
+	},
+	"scripts": {
+		"lint": "find packages -name '*.php' -not -path '*/node_modules/*' -not -path '*/vendor/*' -not -path '*/build/*' -print0 | xargs -0 -n1 php -l",
+		"phpcs": "phpcs",
+		"phpcbf": "phpcbf",
+		"phpstan": "phpstan analyse --memory-limit=1G",
+		"test": "phpunit"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
+		"platform": {
+			"php": "8.2.0"
+		},
+		"sort-packages": true
+	}
+}

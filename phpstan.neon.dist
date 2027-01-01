@@ -1,0 +1,32 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+
+parameters:
+	level: 8
+	treatPhpDocTypesAsCertain: false
+	scanFiles:
+		- vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php
+		- packages/dasform/vendor/woocommerce/action-scheduler/functions.php
+	ignoreErrors:
+		-
+			identifier: requireOnce.fileNotFound
+			path: packages/dasform/tests/Integration/bootstrap.php
+		-
+			# Repeated requests can give different results.
+			identifier: staticMethod.alreadyNarrowedType
+			path: packages/dasform/tests/Integration/*
+		-
+			# The base class allows both types; a subclass may return only one.
+			identifier: return.unusedType
+			path: packages/dasform/src/Fields/*
+	phpVersion:
+		min: 80200
+		max: 80499
+	paths:
+		- packages/dasform
+		- packages/dasform-mailchimp
+		- packages/dasform-hubspot
+	excludePaths:
+		- packages/*/node_modules/* (?)
+		- packages/*/vendor/* (?)
+		- packages/*/build/* (?)

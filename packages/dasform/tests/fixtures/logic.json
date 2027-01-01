@@ -1,0 +1,1164 @@
+{
+	"conditions": [
+		{
+			"name": "is 'Yes' on 'yes'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": "Yes"
+					}
+				]
+			},
+			"values": {
+				"a": "yes"
+			},
+			"visible": true
+		},
+		{
+			"name": "is 'yes' on 'no'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": "yes"
+					}
+				]
+			},
+			"values": {
+				"a": "no"
+			},
+			"visible": false
+		},
+		{
+			"name": "is '' on ''",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": ""
+					}
+				]
+			},
+			"values": {
+				"a": ""
+			},
+			"visible": true
+		},
+		{
+			"name": "is 'b' on ['a', 'b']",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": "b"
+					}
+				]
+			},
+			"values": {
+				"a": [ "a", "b" ]
+			},
+			"visible": true
+		},
+		{
+			"name": "is_not 'b' on ['a', 'b']",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is_not",
+						"value": "b"
+					}
+				]
+			},
+			"values": {
+				"a": [ "a", "b" ]
+			},
+			"visible": false
+		},
+		{
+			"name": "is_not 'b' on ''",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is_not",
+						"value": "b"
+					}
+				]
+			},
+			"values": {
+				"a": ""
+			},
+			"visible": true
+		},
+		{
+			"name": "contains 'ell' on 'Hello'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "contains",
+						"value": "ell"
+					}
+				]
+			},
+			"values": {
+				"a": "Hello"
+			},
+			"visible": true
+		},
+		{
+			"name": "contains '' on 'x'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "contains",
+						"value": ""
+					}
+				]
+			},
+			"values": {
+				"a": "x"
+			},
+			"visible": false
+		},
+		{
+			"name": "not_contains 'z' on 'abc'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "not_contains",
+						"value": "z"
+					}
+				]
+			},
+			"values": {
+				"a": "abc"
+			},
+			"visible": true
+		},
+		{
+			"name": "starts_with 'he' on 'Hello'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "starts_with",
+						"value": "he"
+					}
+				]
+			},
+			"values": {
+				"a": "Hello"
+			},
+			"visible": true
+		},
+		{
+			"name": "ends_with 'LO' on 'hello'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "ends_with",
+						"value": "LO"
+					}
+				]
+			},
+			"values": {
+				"a": "hello"
+			},
+			"visible": true
+		},
+		{
+			"name": "is 'é' on 'É'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": "é"
+					}
+				]
+			},
+			"values": {
+				"a": "É"
+			},
+			"visible": true
+		},
+		{
+			"name": "gt '5' on '10'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "gt",
+						"value": "5"
+					}
+				]
+			},
+			"values": {
+				"a": "10"
+			},
+			"visible": true
+		},
+		{
+			"name": "gt '5' on '5'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "gt",
+						"value": "5"
+					}
+				]
+			},
+			"values": {
+				"a": "5"
+			},
+			"visible": false
+		},
+		{
+			"name": "gte '5' on '5.0'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "gte",
+						"value": "5"
+					}
+				]
+			},
+			"values": {
+				"a": "5.0"
+			},
+			"visible": true
+		},
+		{
+			"name": "lt '5' on 'abc'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "lt",
+						"value": "5"
+					}
+				]
+			},
+			"values": {
+				"a": "abc"
+			},
+			"visible": false
+		},
+		{
+			"name": "lt '5' on ''",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "lt",
+						"value": "5"
+					}
+				]
+			},
+			"values": {
+				"a": ""
+			},
+			"visible": false
+		},
+		{
+			"name": "lte '-1' on '-1'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "lte",
+						"value": "-1"
+					}
+				]
+			},
+			"values": {
+				"a": "-1"
+			},
+			"visible": true
+		},
+		{
+			"name": "empty '' on []",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "empty",
+						"value": ""
+					}
+				]
+			},
+			"values": {
+				"a": []
+			},
+			"visible": true
+		},
+		{
+			"name": "empty '' on '0'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "empty",
+						"value": ""
+					}
+				]
+			},
+			"values": {
+				"a": "0"
+			},
+			"visible": false
+		},
+		{
+			"name": "not_empty '' on {'line1': '', 'city': 'Rome'}",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "not_empty",
+						"value": ""
+					}
+				]
+			},
+			"values": {
+				"a": {
+					"line1": "",
+					"city": "Rome"
+				}
+			},
+			"visible": true
+		},
+		{
+			"name": "empty '' on {'line1': '', 'city': ''}",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "empty",
+						"value": ""
+					}
+				]
+			},
+			"values": {
+				"a": {
+					"line1": "",
+					"city": ""
+				}
+			},
+			"visible": true
+		},
+		{
+			"name": "is 'x' on 'x'",
+			"conditions": {
+				"action": "hide",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": "x"
+					}
+				]
+			},
+			"values": {
+				"a": "x"
+			},
+			"visible": false
+		},
+		{
+			"name": "bogus 'x' on 'y'",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "bogus",
+						"value": "x"
+					}
+				]
+			},
+			"values": {
+				"a": "y"
+			},
+			"visible": true
+		},
+		{
+			"name": "unknown field ignored",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "gone",
+						"operator": "is",
+						"value": "x"
+					}
+				]
+			},
+			"values": {
+				"a": ""
+			},
+			"visible": true
+		},
+		{
+			"name": "no conditions",
+			"conditions": {},
+			"values": {},
+			"visible": true
+		},
+		{
+			"name": "any",
+			"conditions": {
+				"action": "show",
+				"match": "any",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": "1"
+					},
+					{
+						"field": "b",
+						"operator": "is",
+						"value": "1"
+					}
+				]
+			},
+			"values": {
+				"a": "0",
+				"b": "1"
+			},
+			"visible": true
+		},
+		{
+			"name": "all",
+			"conditions": {
+				"action": "show",
+				"match": "all",
+				"rules": [
+					{
+						"field": "a",
+						"operator": "is",
+						"value": "1"
+					},
+					{
+						"field": "b",
+						"operator": "is",
+						"value": "1"
+					}
+				]
+			},
+			"values": {
+				"a": "0",
+				"b": "1"
+			},
+			"visible": false
+		}
+	],
+	"formulas": {
+		"values": {
+			"qty": "3",
+			"price": "19.99",
+			"none": "",
+			"text": "abc",
+			"multi": [ "1.5", "2" ],
+			"neg": "-2"
+		},
+		"cases": [
+			{
+				"formula": "1 + 2 * 3",
+				"decimals": 0,
+				"result": "7"
+			},
+			{
+				"formula": "(1 + 2) * 3",
+				"decimals": 0,
+				"result": "9"
+			},
+			{
+				"formula": "{qty} * {price}",
+				"decimals": 2,
+				"result": "59.97"
+			},
+			{
+				"formula": "10 - 4 - 3",
+				"decimals": 0,
+				"result": "3"
+			},
+			{
+				"formula": "8 / 4 / 2",
+				"decimals": 0,
+				"result": "1"
+			},
+			{
+				"formula": "-{qty} + 1",
+				"decimals": 0,
+				"result": "-2"
+			},
+			{
+				"formula": "--2",
+				"decimals": 0,
+				"result": "2"
+			},
+			{
+				"formula": "2 * -3",
+				"decimals": 0,
+				"result": "-6"
+			},
+			{
+				"formula": "1 / 0",
+				"decimals": 2,
+				"result": ""
+			},
+			{
+				"formula": "1 / {none}",
+				"decimals": 2,
+				"result": ""
+			},
+			{
+				"formula": "{none} + {text}",
+				"decimals": 2,
+				"result": "0.00"
+			},
+			{
+				"formula": "{multi}",
+				"decimals": 1,
+				"result": "3.5"
+			},
+			{
+				"formula": "{missing}",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "min(4, {qty}, 9)",
+				"decimals": 0,
+				"result": "3"
+			},
+			{
+				"formula": "max(4, 9)",
+				"decimals": 0,
+				"result": "9"
+			},
+			{
+				"formula": "abs({neg})",
+				"decimals": 0,
+				"result": "2"
+			},
+			{
+				"formula": "round(2.345, 2)",
+				"decimals": 3,
+				"result": "2.350"
+			},
+			{
+				"formula": "round(-2.5)",
+				"decimals": 0,
+				"result": "-3"
+			},
+			{
+				"formula": "2.5",
+				"decimals": 0,
+				"result": "3"
+			},
+			{
+				"formula": "-2.5",
+				"decimals": 0,
+				"result": "-3"
+			},
+			{
+				"formula": "1.005",
+				"decimals": 2,
+				"result": "1.01"
+			},
+			{
+				"formula": "0 * -1",
+				"decimals": 0,
+				"result": "0"
+			},
+			{
+				"formula": "-0.001",
+				"decimals": 2,
+				"result": "0.00"
+			},
+			{
+				"formula": "1 +",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "1 2",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "(1",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "alert(1)",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "constructor(1)",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "1; 2",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "9999999999999999",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": ".5 + 1.",
+				"decimals": 1,
+				"result": "1.5"
+			},
+			{
+				"formula": "abs(1, 2)",
+				"decimals": 0,
+				"result": ""
+			},
+			{
+				"formula": "0.1 + 0.2",
+				"decimals": 6,
+				"result": "0.300000"
+			},
+			{
+				"formula": "{qty}\n* 2",
+				"decimals": 0,
+				"result": "6"
+			}
+		]
+	},
+	"states": [
+		{
+			"name": "hidden field is emptied and hides what depends on it",
+			"schema": {
+				"fields": [
+					{
+						"name": "a",
+						"type": "text"
+					},
+					{
+						"name": "b",
+						"type": "text",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "a",
+									"operator": "is",
+									"value": "1"
+								}
+							]
+						}
+					},
+					{
+						"name": "c",
+						"type": "text",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "b",
+									"operator": "is",
+									"value": "1"
+								}
+							]
+						}
+					}
+				],
+				"steps": []
+			},
+			"input": {
+				"a": "0",
+				"b": "1",
+				"c": "x"
+			},
+			"visible": {
+				"a": true,
+				"b": false,
+				"c": false
+			},
+			"steps": [],
+			"values": {
+				"a": "0",
+				"b": "",
+				"c": ""
+			}
+		},
+		{
+			"name": "dependency on a later field",
+			"schema": {
+				"fields": [
+					{
+						"name": "a",
+						"type": "text",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "b",
+									"operator": "is",
+									"value": "1"
+								}
+							]
+						}
+					},
+					{
+						"name": "b",
+						"type": "text",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "c",
+									"operator": "is",
+									"value": "1"
+								}
+							]
+						}
+					},
+					{
+						"name": "c",
+						"type": "text"
+					}
+				],
+				"steps": []
+			},
+			"input": {
+				"a": "x",
+				"b": "1",
+				"c": ""
+			},
+			"visible": {
+				"a": false,
+				"b": false,
+				"c": true
+			},
+			"steps": [],
+			"values": {
+				"a": "",
+				"b": "",
+				"c": ""
+			}
+		},
+		{
+			"name": "hidden step hides its fields",
+			"schema": {
+				"fields": [
+					{
+						"name": "a",
+						"type": "text",
+						"step": 0
+					},
+					{
+						"name": "b",
+						"type": "text",
+						"step": 1
+					}
+				],
+				"steps": [
+					{},
+					{
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "a",
+									"operator": "is",
+									"value": "go"
+								}
+							]
+						}
+					}
+				]
+			},
+			"input": {
+				"a": "stop",
+				"b": "x"
+			},
+			"visible": {
+				"a": true,
+				"b": false
+			},
+			"steps": [ true, false ],
+			"values": {
+				"a": "stop",
+				"b": ""
+			}
+		},
+		{
+			"name": "calculation drives a condition",
+			"schema": {
+				"fields": [
+					{
+						"name": "qty",
+						"type": "number"
+					},
+					{
+						"name": "total",
+						"type": "calculation",
+						"formula": "{qty} * 10",
+						"decimals": 0
+					},
+					{
+						"name": "note",
+						"type": "text",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "total",
+									"operator": "gt",
+									"value": "50"
+								}
+							]
+						}
+					}
+				],
+				"steps": []
+			},
+			"input": {
+				"qty": "6",
+				"total": "1",
+				"note": "hi"
+			},
+			"visible": {
+				"qty": true,
+				"total": true,
+				"note": true
+			},
+			"steps": [],
+			"values": {
+				"qty": "6",
+				"total": "60",
+				"note": "hi"
+			}
+		},
+		{
+			"name": "calculation ignores a hidden field",
+			"schema": {
+				"fields": [
+					{
+						"name": "extra",
+						"type": "number",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "want",
+									"operator": "is",
+									"value": "yes"
+								}
+							]
+						}
+					},
+					{
+						"name": "want",
+						"type": "text"
+					},
+					{
+						"name": "total",
+						"type": "calculation",
+						"formula": "10 + {extra}",
+						"decimals": 0
+					}
+				],
+				"steps": []
+			},
+			"input": {
+				"extra": "5",
+				"want": "no"
+			},
+			"visible": {
+				"extra": false,
+				"want": true,
+				"total": true
+			},
+			"steps": [],
+			"values": {
+				"extra": "",
+				"want": "no",
+				"total": "10"
+			}
+		},
+		{
+			"name": "calculation refers to a later one",
+			"schema": {
+				"fields": [
+					{
+						"name": "total",
+						"type": "calculation",
+						"formula": "{sub} * 2",
+						"decimals": 0
+					},
+					{
+						"name": "sub",
+						"type": "calculation",
+						"formula": "{qty} + 1",
+						"decimals": 0
+					},
+					{
+						"name": "qty",
+						"type": "number"
+					}
+				],
+				"steps": []
+			},
+			"input": {
+				"qty": "4"
+			},
+			"visible": {
+				"total": true,
+				"sub": true,
+				"qty": true
+			},
+			"steps": [],
+			"values": {
+				"total": "10",
+				"sub": "5",
+				"qty": "4"
+			}
+		},
+		{
+			"name": "circular rules end",
+			"schema": {
+				"fields": [
+					{
+						"name": "a",
+						"type": "text",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "b",
+									"operator": "empty",
+									"value": ""
+								}
+							]
+						}
+					},
+					{
+						"name": "b",
+						"type": "text",
+						"conditions": {
+							"action": "show",
+							"match": "all",
+							"rules": [
+								{
+									"field": "a",
+									"operator": "not_empty",
+									"value": ""
+								}
+							]
+						}
+					}
+				],
+				"steps": []
+			},
+			"input": {
+				"a": "1",
+				"b": "1"
+			},
+			"visible": null,
+			"steps": [],
+			"values": null
+		}
+	],
+	"patterns": {
+		"presets": {
+			"email": {
+				"valid": [ "ada@example.com", "o'brien+x@mail.example.co.uk" ],
+				"invalid": [
+					"nope",
+					"ada@example",
+					"a b@example.com",
+					"ada@-example.com",
+					"ada@example.com, b@example.com"
+				]
+			},
+			"phone": {
+				"valid": [
+					"555-0123",
+					"+44 20 7946 0958",
+					"(212) 555-0123 x12"
+				],
+				"invalid": [ "1234", "call me" ]
+			},
+			"phone_us": {
+				"valid": [
+					"2125550123",
+					"212-555-0123",
+					"(212) 555-0123",
+					"(212)555.0123",
+					"+1 212 555 0123",
+					"1-212-555-0123"
+				],
+				"invalid": [
+					"555-0123",
+					"112 555 0123",
+					"(212 555 0123",
+					"+44 20 7946 0958",
+					"212 555 01234"
+				]
+			},
+			"phone_international": {
+				"valid": [
+					"+442079460958",
+					"+44 (20) 7946-0958",
+					"+1 212 555 0123"
+				],
+				"invalid": [
+					"020 7946 0958",
+					"+0 123 456 789",
+					"+1",
+					"+1234567890123456"
+				]
+			}
+		},
+		"custom": [
+			{
+				"pattern": "[A-Z]{2}[0-9]{4}",
+				"value": "AB1234",
+				"matches": true
+			},
+			{
+				"pattern": "[A-Z]{2}[0-9]{4}",
+				"value": "xAB1234",
+				"matches": false
+			},
+			{
+				"pattern": "cat|dog",
+				"value": "catalog",
+				"matches": false
+			},
+			{
+				"pattern": "cat|dog",
+				"value": "dog",
+				"matches": true
+			},
+			{
+				"pattern": "https://.+/~#",
+				"value": "https://a/~#",
+				"matches": true
+			},
+			{
+				"pattern": "\\d+",
+				"value": "١٢",
+				"matches": false
+			},
+			{
+				"pattern": "\\w+",
+				"value": "é",
+				"matches": false
+			},
+			{
+				"pattern": ".{2}",
+				"value": "é😀",
+				"matches": true
+			},
+			{
+				"pattern": "[\\u00e0-\\u{ff}]",
+				"value": "é",
+				"matches": true
+			},
+			{
+				"pattern": "\\\\u0041",
+				"value": "\\u0041",
+				"matches": true
+			},
+			{
+				"pattern": "\\p{Lu}.*",
+				"value": "Éa",
+				"matches": true
+			},
+			{
+				"pattern": "[a-z",
+				"value": "anything",
+				"matches": true
+			},
+			{
+				"pattern": "a)|(b",
+				"value": "zzz",
+				"matches": true
+			}
+		]
+	}
+}

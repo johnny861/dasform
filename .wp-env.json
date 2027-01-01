@@ -1,0 +1,15 @@
+{
+	"core": null,
+	"phpVersion": "8.2",
+	"testsEnvironment": false,
+	"plugins": [
+		"./packages/dasform",
+		"./packages/dasform-mailchimp",
+		"./packages/dasform-hubspot"
+	],
+	"config": {
+		"WP_DEBUG": true,
+		"WP_DEBUG_LOG": true,
+		"SCRIPT_DEBUG": true
+	}
+}

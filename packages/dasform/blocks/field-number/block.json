@@ -1,0 +1,64 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/field-number",
+	"title": "Number",
+	"category": "dasform",
+	"icon": "calculator",
+	"description": "A number, with optional limits.",
+	"textdomain": "dasform",
+	"attributes": {
+		"name": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"help": {
+			"type": "string",
+			"default": ""
+		},
+		"required": {
+			"type": "boolean",
+			"default": false
+		},
+		"isPersonal": {
+			"type": "boolean",
+			"default": false
+		},
+		"conditions": {
+			"type": "object",
+			"default": {}
+		},
+		"prefillParam": {
+			"type": "string",
+			"default": ""
+		},
+		"defaultValue": {
+			"type": "string",
+			"default": ""
+		},
+		"placeholder": {
+			"type": "string",
+			"default": ""
+		},
+		"min": {
+			"type": "number"
+		},
+		"max": {
+			"type": "number"
+		},
+		"step": {
+			"type": "number"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/form" ],
+	"style": "dasform-form"
+}

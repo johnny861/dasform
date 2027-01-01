@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/email-column",
+	"title": "Email column",
+	"category": "dasform",
+	"icon": "align-center",
+	"description": "One column.",
+	"textdomain": "dasform",
+	"attributes": {
+		"width": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"parent": [ "dasform/email-columns" ]
+}

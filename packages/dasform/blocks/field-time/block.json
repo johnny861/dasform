@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/field-time",
+	"title": "Time",
+	"category": "dasform",
+	"icon": "clock",
+	"description": "A time of day.",
+	"textdomain": "dasform",
+	"attributes": {
+		"name": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"help": {
+			"type": "string",
+			"default": ""
+		},
+		"required": {
+			"type": "boolean",
+			"default": false
+		},
+		"isPersonal": {
+			"type": "boolean",
+			"default": false
+		},
+		"conditions": {
+			"type": "object",
+			"default": {}
+		},
+		"prefillParam": {
+			"type": "string",
+			"default": ""
+		},
+		"defaultValue": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/form" ],
+	"style": "dasform-form"
+}
