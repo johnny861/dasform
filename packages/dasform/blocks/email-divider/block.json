@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/email-divider",
+	"title": "Email divider",
+	"category": "dasform",
+	"icon": "minus",
+	"description": "A horizontal line.",
+	"textdomain": "dasform",
+	"attributes": {
+		"color": {
+			"type": "string",
+			"default": "#d4d4d8"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/email" ]
+}

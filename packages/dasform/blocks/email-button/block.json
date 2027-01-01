@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/email-button",
+	"title": "Email button",
+	"category": "dasform",
+	"icon": "button",
+	"description": "A button that works in every email client.",
+	"textdomain": "dasform",
+	"attributes": {
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"backgroundColor": {
+			"type": "string",
+			"default": "#1d4ed8"
+		},
+		"textColor": {
+			"type": "string",
+			"default": "#ffffff"
+		},
+		"align": {
+			"type": "string",
+			"enum": [ "left", "center", "right" ],
+			"default": "left"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/email" ]
+}

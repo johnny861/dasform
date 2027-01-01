@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/email-all-fields",
+	"title": "All fields",
+	"category": "dasform",
+	"icon": "editor-table",
+	"description": "A table of the submitted answers.",
+	"textdomain": "dasform",
+	"attributes": {},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/email" ]
+}

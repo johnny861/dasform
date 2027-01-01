@@ -1,0 +1,47 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/field-calculation",
+	"title": "Calculation",
+	"category": "dasform",
+	"icon": "chart-line",
+	"description": "A result worked out from other fields.",
+	"textdomain": "dasform",
+	"attributes": {
+		"name": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"help": {
+			"type": "string",
+			"default": ""
+		},
+		"conditions": {
+			"type": "object",
+			"default": {}
+		},
+		"isPersonal": {
+			"type": "boolean",
+			"default": false
+		},
+		"formula": {
+			"type": "string",
+			"default": ""
+		},
+		"decimals": {
+			"type": "integer",
+			"default": 2
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/form" ],
+	"style": "dasform-form"
+}

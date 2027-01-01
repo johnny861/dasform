@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/form",
+	"title": "Form",
+	"category": "dasform",
+	"icon": "feedback",
+	"description": "Holds the fields and settings of a form.",
+	"textdomain": "dasform",
+	"attributes": {
+		"submitLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"confirmation": {
+			"type": "object",
+			"default": {}
+		},
+		"notifications": {
+			"type": "array",
+			"default": []
+		},
+		"storeSubmissions": {
+			"type": "boolean",
+			"default": true
+		},
+		"retentionDays": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"inserter": false,
+		"multiple": false
+	},
+	"editorScript": "dasform-editor",
+	"style": "dasform-form"
+}

@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/step",
+	"title": "Step",
+	"category": "dasform",
+	"icon": "excerpt-view",
+	"description": "One page of a multi-step form.",
+	"textdomain": "dasform",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"conditions": {
+			"type": "object",
+			"default": {}
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"parent": [ "dasform/form" ],
+	"style": "dasform-form"
+}

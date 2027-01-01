@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/email",
+	"title": "Email",
+	"category": "dasform",
+	"icon": "email-alt",
+	"description": "Holds the content and colors of an email.",
+	"textdomain": "dasform",
+	"attributes": {
+		"width": {
+			"type": "integer",
+			"default": 600
+		},
+		"backgroundColor": {
+			"type": "string",
+			"default": "#f4f4f5"
+		},
+		"contentColor": {
+			"type": "string",
+			"default": "#ffffff"
+		},
+		"textColor": {
+			"type": "string",
+			"default": "#1e1e1e"
+		},
+		"linkColor": {
+			"type": "string",
+			"default": "#1d4ed8"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"inserter": false,
+		"multiple": false
+	},
+	"editorScript": "dasform-editor"
+}

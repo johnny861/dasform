@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/field-hidden",
+	"title": "Hidden",
+	"category": "dasform",
+	"icon": "hidden",
+	"description": "A value visitors do not see.",
+	"textdomain": "dasform",
+	"attributes": {
+		"name": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"isPersonal": {
+			"type": "boolean",
+			"default": false
+		},
+		"prefillParam": {
+			"type": "string",
+			"default": ""
+		},
+		"defaultValue": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/form" ],
+	"style": "dasform-form"
+}

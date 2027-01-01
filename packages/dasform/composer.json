@@ -1,0 +1,15 @@
+{
+	"name": "johnny861/dasform",
+	"description": "Libraries bundled with the DasForm WordPress plugin.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.2",
+		"woocommerce/action-scheduler": "3.9.3"
+	},
+	"config": {
+		"platform": {
+			"php": "8.2.0"
+		}
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dasform/email-spacer",
+	"title": "Email spacer",
+	"category": "dasform",
+	"icon": "image-flip-vertical",
+	"description": "Empty space.",
+	"textdomain": "dasform",
+	"attributes": {
+		"height": {
+			"type": "integer",
+			"default": 24
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "dasform-editor",
+	"ancestor": [ "dasform/email" ]
+}
